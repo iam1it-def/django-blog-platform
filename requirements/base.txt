@@ -1,0 +1,28 @@
+Django>=5.1,<5.2
+
+# REST API
+djangorestframework>=3.15
+djangorestframework-simplejwt>=5.3
+django-filter>=24.3
+drf-spectacular>=0.27
+django-cors-headers>=4.4
+
+# Database
+psycopg[binary]>=3.2
+
+# Cache & async tasks
+redis>=5.0
+django-redis>=5.4
+celery>=5.4
+
+# Domain features
+django-mptt>=0.16
+markdown>=3.7
+bleach>=6.1
+Pillow>=10.4
+
+# Configuration
+django-environ>=0.11
+
+# WSGI server
+gunicorn>=23.0
